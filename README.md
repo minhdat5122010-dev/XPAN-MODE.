@@ -39,7 +39,7 @@
 
 | | |
 |---|---|
-| Hệ điều hành | Android **10** (API 29) trở lên |
+| Hệ điều hành | Android **14** (API 29) trở lên |
 | Camera | Máy hỗ trợ **Camera2** (hầu hết máy từ 2019 trở đi) |
 | Khuyến nghị | Máy có nhiều camera (góc rộng / chính / tele) để dùng đủ các nút tiêu cự |
 
